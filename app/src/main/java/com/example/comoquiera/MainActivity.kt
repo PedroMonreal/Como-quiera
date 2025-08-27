@@ -29,8 +29,12 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
+
+//Pedro A. Monreal
+=======
 //22130532
 //
+
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
