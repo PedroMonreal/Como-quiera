@@ -30,6 +30,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 //22130532
+//
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     Text(
